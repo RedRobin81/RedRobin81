@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there, I'm RedRobin81 🌊
 
-<!--
-**RedRobin81/RedRobin81** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student who is never far from open source
 
-Here are some ideas to get you started:
+> Build engineer | Go & PostgreSQL. Automating everything. Loves fountain pens. German & Indonesian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 📍 Based in Dallas, United States
+- 🎯 Interested in developer tooling and databases
+- 💬 Ask me about self-hosting
+- 🔭 Currently building my dotfiles
+
+### Off-screen
+
+- Enjoys cooking and violin
+- Happiest with a coffee and a blank page
+
+### Toolbox
+
+- `Go`
+- `Kotlin`
+- `Elixir`
+- `Go & Docker`
+- `R`
+- `Dart`
+
+### Off the clock
+
+- ⚡ I enjoy reading other people's dotfiles.
+
+_Feel free to reach out if something here resonates._
